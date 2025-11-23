@@ -1,0 +1,105 @@
+.header15 {
+    width: 100%;
+    height: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #081130;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.otzyv-card {
+    width: 1000px;
+    height: 700px;
+    background: white;
+    border-radius: 16px;
+    display: flex;  
+    box-shadow: 0 4px 30px rgba(0,0,0,0.15);
+}
+
+.content {
+    width: 55%;
+    padding-left: 50px;
+}
+
+.icon {
+    font-size: 40px;
+    color: #6D6BFF;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.text3{
+    font-size: 15px;
+    line-height: 1.55;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.href {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #6D6BFF;
+    text-decoration: none;
+}
+
+.photo-block {
+    width: 35%;
+    text-align: center;
+}
+
+.testimonal {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    margin: 0 auto;
+   margin-top: 40px;
+}
+
+
+.name {
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.city {
+    font-size: 14px;
+    color: #777;
+}
+
+
+.Card-btn {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.left {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    background: #FFD94A;
+    font-size: 22px;
+    cursor: pointer;
+    line-height: 45px;
+}
+
+.dym3 img{
+   width: 1520px;
+}
+.minit{
+    color: white;
+}
+.Card-btn button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

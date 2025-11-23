@@ -1,0 +1,24 @@
+.conteiner{
+    max-width: 1600px;
+    margin: auto;
+    font-size: 30px;
+   
+}
+
+.keksis{
+    padding-left: 480px;
+    padding-top: 8px;
+    font-weight: 100;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.Gallery img{
+    width: 500px;
+    height: 370px;
+    margin-left: 5px;
+}
+.Gallery{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 900px;
+    gap: 1px;
+}

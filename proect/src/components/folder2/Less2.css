@@ -1,0 +1,45 @@
+.section11 {
+    max-width: 1600px;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 5fr));
+    gap: 20px;
+    background-color: white;
+    margin-left: 100px;
+
+}
+
+.header8 {
+    margin: auto;
+}
+
+.section10 h2 {
+    margin-top: 20px;
+}
+
+.section10 p {
+    margin-top: 10px;
+}
+
+.section10 button {
+    margin-top: 10px;
+}
+
+.section11 {
+    transition: 0.3;
+}
+
+.section10:hover {
+    transform: translateY(-10px);
+    /* ← Ойдо которулат */
+}
+
+.img {
+    width: 100%;
+    transition: 0.3s;
+}
+
+.section10:hover .img {
+    transform: scale(1.12);
+    /* кааласаң чоңоюп да турсун */
+}
